@@ -1,8 +1,9 @@
 Welcome to the ecoin wiki!
 
-Dos tipos de usuarios:
+Tipos de usuarios:
 
 - Participantes
+- Controladores
 - Administradores
 
 ## Funcionalidades
