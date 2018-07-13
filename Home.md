@@ -6,7 +6,7 @@ Tipos de usuarios:
 - Controladores
 - Administradores
 
-## Funcionalidades
+## Requisitos funcionalidades
 
 ### Participantes
 
