@@ -1,11 +1,5 @@
 Welcome to the ecoin wiki!
 
-Tipos de usuarios:
-
-- Participantes
-- Controladores
-- Administradores
-
 ## Requisitos funcionalidades
 
 ### Participantes
