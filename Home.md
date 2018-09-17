@@ -4,4 +4,4 @@ Welcome to the ecoin wiki!
 
 * [Funcionalidades (Requisitos)](https://github.com/pendrag/ecoin/wiki/Funcionalidades-(Requisitos))
 * [Roles de usuario](https://github.com/pendrag/ecoin/wiki/Roles-de-usuario)
-* [Mockup](https://github.com/pendrag/ecoin/wiki/Mockup)
+* [Storyboard](https://github.com/pendrag/ecoin/wiki/Storyboard)
